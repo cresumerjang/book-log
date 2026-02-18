@@ -1,37 +1,37 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+이 파일은 Claude Code(claude.ai/code)가 이 저장소에서 작업할 때 참고하는 가이드입니다.
 
-## Project Overview
+## 프로젝트 개요
 
-Book-log is a React 19 + TypeScript frontend app built with Vite 7. Currently at scaffold stage (default Vite template). Package manager is pnpm.
+React 19 + TypeScript 프론트엔드 앱으로 Vite 7 기반. 현재 초기 스캐폴드 상태(기본 Vite 템플릿). 패키지 매니저는 pnpm.
 
-## Commands
+## 명령어
 
-- `pnpm dev` — Start dev server with HMR
-- `pnpm build` — Type-check (`tsc -b`) then bundle with Vite
-- `pnpm lint` — Run ESLint across all `.ts`/`.tsx` files
-- `pnpm preview` — Preview production build locally
+- `pnpm dev` — HMR 개발 서버 실행
+- `pnpm build` — 타입 체크(`tsc -b`) 후 Vite 번들링
+- `pnpm lint` — 모든 `.ts`/`.tsx` 파일 ESLint 실행
+- `pnpm preview` — 프로덕션 빌드 로컬 미리보기
 
-No test framework is configured yet.
+테스트 프레임워크는 아직 설정되지 않음.
 
-## Architecture
+## 아키텍처
 
-- **Entry point**: `index.html` → `src/main.tsx` → `src/App.tsx`
-- **Styling**: Plain CSS imports (no CSS modules, no Tailwind)
-- **No routing, state management, or backend/API layer** is set up yet
+- **진입점**: `index.html` → `src/main.tsx` → `src/App.tsx`
+- **스타일링**: 일반 CSS import (CSS 모듈, Tailwind 미사용)
+- **라우팅, 상태 관리, 백엔드/API 레이어**는 아직 미구성
 
-## TypeScript Configuration
+## TypeScript 설정
 
-Strict mode with additional checks enabled:
+strict 모드에 추가 검사 활성화:
 - `noUnusedLocals`, `noUnusedParameters`, `noFallthroughCasesInSwitch`
-- `verbatimModuleSyntax: true` — must use `import type` for type-only imports
+- `verbatimModuleSyntax: true` — 타입 전용 import는 반드시 `import type` 사용
 - `erasableSyntaxOnly: true`
-- Target: ES2022, JSX: `react-jsx` (no React import needed)
+- 타겟: ES2022, JSX: `react-jsx` (React import 불필요)
 
-## Linting
+## 린팅
 
-ESLint v9 flat config with:
-- `typescript-eslint` recommended rules
+ESLint v9 flat config 사용:
+- `typescript-eslint` 권장 규칙
 - `eslint-plugin-react-hooks`
 - `eslint-plugin-react-refresh`
